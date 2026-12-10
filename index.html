@@ -31,11 +31,13 @@
 <main>
 
 <h1>Delaunay — Privacy Policy</h1>
-<p class="date">Last updated: 25 November 2026</p>
+<p class="date">Last updated: 10 December 2026</p>
 
 <div class="summary">
-  <p><strong>In short.</strong> Delaunay is a game with no account, no ads and no purchases.</p>
-  <p>Your progress and settings stay on your device.</p>
+  <p><strong>In short.</strong> Delaunay is a game with no account and no ads. Optional in-app
+     purchases are paid through Apple's App Store or Google Play; I never see your payment details.</p>
+  <p>Your progress, settings and balance stay on your device. The app downloads the daily puzzles
+     from my server, which sends nothing about you back.</p>
   <p>If, and only if, you agree when the app asks, it shares anonymous play statistics and crash
      reports to help improve the game. You can change your mind at any time in the app's Settings.</p>
 </div>
@@ -51,10 +53,31 @@
   <li>your puzzle progress, scores and stars, including your progress and limbos in Limbo Mode,
       and whether that mode is unlocked and switched on;</li>
   <li>your local match statistics and your last match setup;</li>
+  <li>your Daily Challenge results, streaks and Shields, your balance of the in-game currency and
+      what you spent it on (retries, past days, hints);</li>
+  <li>the purchases delivered to this installation (which product, the store's transaction
+      number, and the amount credited) and whether you are a Supporter;</li>
   <li>your settings (music and sound volume, vibration), which tutorials you have seen, and your
       answer to the statistics question.</li>
 </ul>
-<p>Uninstalling the app deletes all of it.</p>
+<p>Uninstalling the app deletes all of it. Your balance is not carried over to another device;
+   Restore Purchases brings back the Supporter purchase from the store.</p>
+
+<h2>2a. The daily puzzles and the shop's settings</h2>
+<p>To offer the Daily Challenge, the app downloads from my server (hosted on Google Firebase
+   Hosting) the list of daily puzzles, the puzzles themselves, and a small settings file (prices of
+   in-game items, the products sold in the shop and any promotion on them). These are ordinary web
+   requests: they carry no account, identifier or game data, only what any web request carries
+   (your IP address and the time of the request). The app compares the time
+   given by the server with your phone's clock to check the date; nothing about that is sent.
+   The hosting service may keep short technical logs of these requests.</p>
+
+<h2>2b. Purchases</h2>
+<p>Purchases in the shop are made with your Apple or Google account and processed by Apple (App
+   Store) or Google (Google Play) under their own terms and privacy policies. I never receive your
+   name, email address or payment details. The store tells the app only which product was bought and
+   a transaction number, so that the app can deliver it on this device. Your purchase history is kept
+   by the store; Restore Purchases asks the store for it again.</p>
 
 <h2>3. What is shared if you agree</h2>
 <p>On first launch the app asks whether you want to share statistics. Nothing described in this
@@ -70,7 +93,14 @@
           and how they end (winner type, top score, duration). Whether a tutorial was opened,
           skipped or completed. Totals of levels cleared, stars and matches played and, once Limbo
           Mode is unlocked, levels cleared and limbos in that mode and whether it is switched on.
+          How Daily Challenges are played (type, difficulty, stars, score, retries, hints used), streak
+          lengths and Shields, and the in-game currency earned and spent.
           General usage such as first open, sessions and time spent in the app.</td></tr>
+  <tr><td>Shop activity<br>(Google Analytics for Firebase)</td>
+      <td>That the shop was opened, which product was bought (for example "small pack" or
+          "Supporter"), the in-game amount it gave and any promotion it was bought under, the outcome
+          of Restore Purchases, and whether this installation has ever made a purchase. Never the
+          price paid, your store account or payment details.</td></tr>
   <tr><td>Crash reports<br>(Firebase Crashlytics)</td>
       <td>When the app crashes or hits an error: the technical trace of the error, the time, and
           the state of the app and device at that moment.</td></tr>
@@ -88,11 +118,13 @@
 <ul>
   <li>Your name, email address, phone number or contacts.</li>
   <li>Your precise location, photos, microphone or camera.</li>
+  <li>Your payment details or your Apple or Google account (purchases are handled by the stores,
+      see section 2b).</li>
   <li>Your advertising identifier. The app shows no ads, and advertising features of the
       analytics service are switched off.</li>
 </ul>
-<p>I do not sell your data, and I do not share it with anyone other than the service provider
-   named in section 6.</p>
+<p>I do not sell your data, and I do not share it with anyone other than the service providers
+   named in sections 2b and 6.</p>
 
 <h2>5. Why the data is used, and your choice</h2>
 <p>The statistics and crash reports are used only to understand how the game is played, find
